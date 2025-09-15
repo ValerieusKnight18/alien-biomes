@@ -8,4 +8,5 @@ Sky Asteroid biome
   - generates above y=256
   - contains many small asteroids
   - asteroids can be Stony, Icy, Metallic, or Carbonaceous
-This mod was designed for the 2025 CurseForge Minecraft ModJam, by ValerieusKnight18 and Bockie404
+
+This mod was designed for the 2025 CurseForge Minecraft ModJam, by ValerieusKnight18
