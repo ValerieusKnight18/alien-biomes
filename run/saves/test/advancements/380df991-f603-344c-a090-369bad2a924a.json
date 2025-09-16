@@ -1,0 +1,57 @@
+{
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2025-09-15 20:39:36 -0400"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:plains": "2025-09-15 20:39:37 -0400"
+    },
+    "done": false
+  },
+  "alien_biomes:recipes/misc/sapphire_pickaxe": {
+    "criteria": {
+      "has_sapphire": "2025-09-15 22:00:32 -0400"
+    },
+    "done": true
+  },
+  "alien_biomes:recipes/misc/sapphire_sword": {
+    "criteria": {
+      "has_sapphire": "2025-09-15 22:00:32 -0400"
+    },
+    "done": true
+  },
+  "alien_biomes:recipes/misc/sapphire_glass": {
+    "criteria": {
+      "has_sapphire": "2025-09-15 22:00:32 -0400"
+    },
+    "done": true
+  },
+  "alien_biomes:recipes/misc/sapphire_axe": {
+    "criteria": {
+      "has_sapphire": "2025-09-15 22:00:32 -0400"
+    },
+    "done": true
+  },
+  "alien_biomes:recipes/misc/sapphire_hoe": {
+    "criteria": {
+      "has_sapphire": "2025-09-15 22:00:32 -0400"
+    },
+    "done": true
+  },
+  "alien_biomes:recipes/misc/sapphire_block": {
+    "criteria": {
+      "has_sapphire": "2025-09-15 22:00:32 -0400"
+    },
+    "done": true
+  },
+  "alien_biomes:recipes/misc/sapphire_shovel": {
+    "criteria": {
+      "has_sapphire": "2025-09-15 22:00:32 -0400"
+    },
+    "done": true
+  },
+  "DataVersion": 3955
+}
